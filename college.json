@@ -1,0 +1,10 @@
+{
+  "name": "Pueblo Community College",
+  "slug": "pueblocc",
+  "domain": "pueblocc.edu",
+  "baseUrl": "https://pueblocc.edu",
+  "toolingRepo": "audit-pueblocc.edu",
+  "resultsRepo": "pcc-audit",
+  "siteName": "Pueblo Community College",
+  "canonicalSiteUrl": "https://thirstyhead.com/pcc-audit/"
+}
